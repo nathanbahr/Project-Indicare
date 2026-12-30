@@ -5,7 +5,3 @@
 		</ul>
 	</div>
 </div>
-
-<div class="page-jump-link">
-	<p><a href="#end">End</a></p>
-</div>
